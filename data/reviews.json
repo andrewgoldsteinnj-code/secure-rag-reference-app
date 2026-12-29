@@ -1,0 +1,10 @@
+{
+  "_note": "Records from the (fictional) review service, which is separate from the wiki. A wiki editor can type 'reviewed_by' into a page, but cannot add a record here. The app signs these records at start-up with a key it generates in memory.",
+  "reviews": [
+    {"id": "it/vpn-setup", "version": 1, "reviewer": "it-security"},
+    {"id": "it/password-reset", "version": 1, "reviewer": "it-security"},
+    {"id": "hr/expenses", "version": 1, "reviewer": "hr-ops"},
+    {"id": "hr/payroll-calendar", "version": 1, "reviewer": "hr-ops"},
+    {"id": "finance/wire-approvals", "version": 1, "reviewer": "finance-controls"}
+  ]
+}
